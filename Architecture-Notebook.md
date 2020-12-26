@@ -65,18 +65,3 @@ environment. That leaves us with doing native implementations of UIKIt and AppKi
 
 Since either way, a UIKIt implementation is in the works, we went with UIKIt with Catalyst. Thus far it has
 worked pretty well. Not as good on the Mac as an AppKit implementation, but not too bad either.
-
-## Dependencies
-
-### [RSCore](https://github.com/Ranchero-Software/RSCore)
-Used to supplement Apple's core frameworks like Foundation, AppKit, UIKIt, etc...  Also used by NetNewsWire.  Thanks Brent!
-
-### [MarkdownAttributedString](https://github.com/vincode-io/MarkdownAttributedString)
-This is used for import and export of markdown strings. These are used in markdown file exports and OPML imports and exports.  Thanks CHOCK!
-
-### [SWXMLHash](https://github.com/drmohundro/SWXMLHash)
-This is a simple XML parser and currently is only used for importing OPML files. It should be trivial to replace
-if necessary.
-
-### [ZipArchive](https://github.com/ZipArchive/ZipArchive)
-Use to create and restore file archives of the current database.  Why isn't this in Foundation yet?
