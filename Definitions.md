@@ -1,5 +1,3 @@
-# Definitions
-
 These are common terms used by the project. They might not be in common use, so we define them here.
 
 ### Document Container
