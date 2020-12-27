@@ -40,6 +40,9 @@ The “database” is a collection of binary plist files. We will discourage ext
 By using plain file system files, we can easily share these files across multiple running processes. This
 is especially useful for Extensions that run out of process. For example Shortcuts or Share Extensions.
 
+### Syncing and Collaboration
+CloudKit will be used to implement Syncing and Collaboration functions in Templeton.
+
 ### Model
 This is where most of the “business” logic resides. The model also maintains the Shadow Table.
 
