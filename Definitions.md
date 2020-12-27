@@ -33,4 +33,4 @@ Contains both a Topic and a Note.
 The main text entry type in an Outline.  Sometimes called a Headline.
 
 ### Note
-Detail information about the Topic is associated with.
+Detail information about the Topic it is associated with.
