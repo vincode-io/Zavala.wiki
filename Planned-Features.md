@@ -1,4 +1,4 @@
-The planned feature set is a work in progress.
+The planned feature set is a work in progress.  You can discuss these features in the [Discussion](https://github.com/vincode-io/Zavala/discussions/56) for it.
 
 * Application
 	* Multi-window support on the Mac and iPad
