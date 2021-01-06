@@ -9,3 +9,5 @@
 ![DevelopmentTeamIDInfo](images/DevelopmentTeamIDInfo.png)
 
 Your **Development Team ID** is the value next to **Organizational Unit**.
+
+_Originally written for the [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) project._
