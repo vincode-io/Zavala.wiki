@@ -54,3 +54,5 @@ functionality disabled.  For example iCloud syncing is disabled because you need
 a paid developer account to build for it.
 
 If you have any problems, we will help you out in [Discussions](https://github.com/vincode-io/Zavala/discussions).
+
+_Originally written for the [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) project._
