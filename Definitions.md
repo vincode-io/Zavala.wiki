@@ -1,15 +1,19 @@
 These are common terms used by the project. They might not be in common use, so we define them here.
 
+### Account
+Can be either an iCloud account or a local account.  An Account contains Documents, Tags, and Document Containers.
+
 ### Document Container
-This generalization of Smart Container and Folder.
+An object that contains documents.
 
-### Smart Container
-This is container that programmatically determines its contents.  Contents can’t be added to directly.
-They have to be added to a Folder and qualify for what ever criteria is used by the Smart Container.
-An example of this would be Favorites in the Library.
+### Tagged Document Container
+This is Document Container that determines its contents based on document tags.  If a Outline is created while a Tagged Document Container is being viewed, the new Outline automatically gets the Tag.
 
-### Folder
-This is a Document Container that actually stores Documents.
+### Search Document Container
+This is a Document Container that determines its contents based on Search criteria.
+
+### Tag
+This is metadata that can be assigned to an Outline to categorize it.
 
 ### Document
 This is a generalization of Script and Outline.
