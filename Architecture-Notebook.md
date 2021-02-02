@@ -50,7 +50,7 @@ This is where most of the “business” logic resides. The model also maintains
 The Shadow Table backs an index based user interface element that displays the Outline Rows.  This could be
 anything in the NSTableView family, for example we currently use UICollectionView.
 
-### Shadow Table Changes
+### Outline Element Changes
 Add, delete, move, and reload indexes are all provided so that the UI can animate any changes that it needs
 to make.  This is how we make the UI fully animatable, but the logic that computes it is fully portable to
 another framework.
