@@ -46,6 +46,13 @@ Access to [find your development team ID](Finding-Your-Development-Team-ID).
 Set `ORGANIZATION_IDENTIFIER` to a reversed domain name that you control or have made up.
 Note that `PROVISIONING_PROFILE_SPECIFIER` should not have a value associated with it.
 
+You will also have to configure an iCloud container for your app. To do so, go to 
+the Zavala target's "Signing & Capabilities" tab. Scroll down to the iCloud section. You 
+should see a checkbox with the name of the iCloud container in red text. Click the "+"
+button below that and enter the iCloud container name shown in red in the dialog. After 
+adding it, Xcode may have updated your `Zavala.entitlements` file. Discard those changes
+if that happens.
+
 You can now open the `Zavala.xccodeproj` in Xcode.
 
 If you have any problems, we will help you out in [Discussions](https://github.com/vincode-io/Zavala/discussions).
