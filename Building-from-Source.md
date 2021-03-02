@@ -1,4 +1,5 @@
-You can build and test Zavala without a paid developer account.
+Building Zavala requires a paid developer account because iCloud syncing is a
+core part of its functionality.
 
 ```bash
 git clone https://github.com/vincode-io/Zavala.git
@@ -37,7 +38,6 @@ CODE_SIGN_IDENTITY = Mac Developer
 DEVELOPMENT_TEAM = <Your Team ID>
 CODE_SIGN_STYLE = Automatic
 ORGANIZATION_IDENTIFIER = <Your Domain Name Reversed>
-DEVELOPER_ENTITLEMENTS = -dev
 PROVISIONING_PROFILE_SPECIFIER =
 ```
 
@@ -47,11 +47,6 @@ Set `ORGANIZATION_IDENTIFIER` to a reversed domain name that you control or have
 Note that `PROVISIONING_PROFILE_SPECIFIER` should not have a value associated with it.
 
 You can now open the `Zavala.xccodeproj` in Xcode.
-
-Now you should be able to build without code signing errors and without modifying
-the Zavala Xcode project.  This is a special build of Zavala with some
-functionality disabled.  For example iCloud syncing is disabled because you need
-a paid developer account to build for it.
 
 If you have any problems, we will help you out in [Discussions](https://github.com/vincode-io/Zavala/discussions).
 
