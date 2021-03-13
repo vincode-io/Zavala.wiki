@@ -1,7 +1,7 @@
 ### [RSCore](https://github.com/Ranchero-Software/RSCore)
 Used to supplement Apple's core frameworks like Foundation, AppKit, UIKIt, etc...  Also used by NetNewsWire.  Thanks Brent!
 
-### [MarkdownAttributedString](https://github.com/vincode-io/MarkdownAttributedString)
+### [MarkdownAttributedString](https://github.com/chockenberry/MarkdownAttributedString)
 This is used for import and export of markdown strings. These are used in markdown file exports and OPML imports and exports.  Thanks Craig!
 
 ### [SWXMLHash](https://github.com/drmohundro/SWXMLHash)
