@@ -8,9 +8,6 @@ This is used for import and export of markdown strings. These are used in markdo
 This is a simple XML parser and currently is only used for importing OPML files. It should be trivial to replace
 if necessary.
 
-### [ZipArchive](https://github.com/ZipArchive/ZipArchive)
-Used to create and restore file archives of the current database.  Why isn't this in Foundation yet?
-
 ### [Sparkle](https://github.com/sparkle-project/Sparkle)
 Used to distribute updates on the Mac.
 
