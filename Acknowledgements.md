@@ -1,3 +1,17 @@
+# Included Source Code
+
+### [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire)
+Various pieces of NetNewsWire were incorporated as needed. For example, the Mac Preferences and iOS Settings
+were lifted initially from NetNewsWire and modified to work with Zavala.
+
+### [SearchTextField](https://github.com/apasccon/SearchTextField)
+This class was copied in and modified to provide autocomplete suggestions.
+
+### [KeyboardTableView](https://github.com/douglashill/KeyboardKit)
+This class was copied in and modified to provide keyboard capabilities to the suggestions from SearchTextField.
+
+# Dependencies
+
 ### [RSCore](https://github.com/Ranchero-Software/RSCore)
 Used to supplement Apple's core frameworks like Foundation, AppKit, UIKIt, etc...  Also used by NetNewsWire.  Thanks Brent!
 
