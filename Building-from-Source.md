@@ -33,7 +33,9 @@ Then create a plain text file in it: `SharedXcodeSettings/DeveloperSettings.xcco
 give it the contents:
 
 ```
-CODE_SIGN_IDENTITY = Mac Developer
+CODE_SIGN_IDENTITY[sdk=macosx*] = Mac Developer
+CODE_SIGN_IDENTITY[sdk=iphoneos*] = iPhone Developer
+CODE_SIGN_IDENTITY[sdk=iphonesimulator*] = iPhone Developer
 DEVELOPMENT_TEAM = <Your Team ID>
 CODE_SIGN_STYLE = Automatic
 ORGANIZATION_IDENTIFIER = <Your Domain Name Reversed>
