@@ -25,12 +25,6 @@ Code that can be executed to manipulate entities in Zavala.
 A hierarchal structure of Rows.
 
 ### Row
-A generalization of Image Row, Text Row, etc… A Row may have other child Rows.
-
-### Image Row
-Contains a single image.
-
-### Text Row
 Contains both a Topic and a Note.
 
 ## Topic
