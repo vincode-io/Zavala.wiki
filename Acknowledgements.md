@@ -18,6 +18,9 @@ Some classes from RSCore were used to provide common functionality and are inclu
 
 # Dependencies
 
+### [Swift Collections](https://github.com/apple/swift-collections)
+Because OrderedSets are awesome.
+
 ### [MarkdownAttributedString](https://github.com/chockenberry/MarkdownAttributedString)
 This is used for import and export of markdown strings. These are used in markdown file exports and OPML imports and exports.  Thanks Craig!
 
