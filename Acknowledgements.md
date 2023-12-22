@@ -23,7 +23,3 @@ Because OrderedSets are awesome.
 
 ### [MarkdownAttributedString](https://github.com/chockenberry/MarkdownAttributedString)
 This is used for import and export of markdown strings. These are used in markdown file exports and OPML imports and exports.  Thanks Craig!
-
-### [SWXMLHash](https://github.com/drmohundro/SWXMLHash)
-This is a simple XML parser and currently is only used for importing OPML files. It should be trivial to replace
-if necessary.
