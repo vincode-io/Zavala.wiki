@@ -10,6 +10,9 @@ This class gracefully handles user movement of a running Mac app.
 ### [SearchTextField](https://github.com/apasccon/SearchTextField)
 This class was copied in and modified to provide autocomplete suggestions.
 
+### [ValueStepper](https://github.com/BalestraPatrick/ValueStepper)
+This class was copied in and is used to show an emulated stepper since Mac Catalyst can't use the native one.
+
 ### [KeyboardTableView](https://github.com/douglashill/KeyboardKit)
 This class was copied in and modified to provide keyboard capabilities to the suggestions from SearchTextField.
 
