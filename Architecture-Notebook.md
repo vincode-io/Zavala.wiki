@@ -21,7 +21,7 @@ All people have the right to express themselves.  We will work to make sure that
 we can make it for all peoples regardless of their physical or mental differences.
 
 ### Scriptable
-This hasn’t been fully determined, but we would like to embed a scripting environment to manipulate the Outlines. AppleScript and Shortcuts support will be made available as well.
+Zavala will has robust Shortcuts support.
 
 ### iCloud Sync
 This is expected of any program that manages data these days.
@@ -29,7 +29,7 @@ This is expected of any program that manages data these days.
 ### Realtime Collaboration
 We should be able to share Outlines and collaborate with others in as close to realtime as is technically feasible.
 
-## Templeton
+## VinOutlineKit
 This is the core framework that contains as much business logic and persistence logic as possible. Ideally, it
 should have as few platform checks as possible and be able to support different Toolkits, be that UIKit, AppKit,
 or SwiftUI.
@@ -56,7 +56,7 @@ to make.  This is how we make the UI fully animatable, but the logic that comput
 another framework.
 
 ### Command Pattern
-We leverage this pattern implementation provided by RSCore.  It allows the UI to issue commands that can provide undo support.  By putting these in Templton, they are reusable by different UI Toolkits.
+We leverage this pattern implementation provided by VinUtility.  It allows the UI to issue commands that can provide undo support.  By putting these in VinOutlineKit, they are reusable by different UI Toolkits.
 
 ## Zavala
 This is the UI layer of the application.
@@ -67,4 +67,4 @@ in. SwiftUI would be a great choice, but in the fall of 2020, it wasn’t ready 
 environment. That leaves us with doing native implementations of UIKIt and AppKit or using UIKit with Catalyst.
 
 Since either way, a UIKIt implementation is in the works, we went with UIKIt with Catalyst. Thus far it has
-worked pretty well. Not as good on the Mac as an AppKit implementation, but not too bad either.
+worked pretty well. Not quite as good on the Mac as an AppKit implementation, but it is very hard to determine that it isn't an AppKit app.
