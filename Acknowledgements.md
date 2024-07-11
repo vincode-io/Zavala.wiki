@@ -23,6 +23,9 @@ Because OrderedSets are awesome.
 ### [Swift Async Algorithms](https://github.com/apple/swift-async-algorithms)
 Lots of Combine-like functionality that pairs with Structured Concurrency beautifully.
 
+### [Swift Markdown](https://github.com/apple/swift-markdown)
+Used to parse partial Markdown documents during paste and drop operations.
+
 ### [MarkdownAttributedString](https://github.com/chockenberry/MarkdownAttributedString)
 This is used for import and export of markdown strings. These are used in markdown file exports and OPML imports and exports.  Thanks Craig!
 
