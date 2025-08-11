@@ -64,7 +64,7 @@ This is the UI layer of the application.
 ### UIKit/Catalyst
 The choice of UIKit to do cross platform development is more a function of the year that the app was developed
 in. SwiftUI would be a great choice, but in the fall of 2020, it wasn’t ready to be used in a production
-environment. That leaves us with doing native implementations of UIKIt and AppKit or using UIKit with Catalyst.
+environment. That leaves us with doing native implementations of UIKit and AppKit or using UIKit with Catalyst.
 
-Since either way, a UIKIt implementation is in the works, we went with UIKIt with Catalyst. Thus far it has
+Since either way, a UIKit implementation is in the works, we went with UIKit with Catalyst. Thus far it has
 worked pretty well. Not quite as good on the Mac as an AppKit implementation, but it is very hard to determine that it isn't an AppKit app.
