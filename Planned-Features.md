@@ -25,6 +25,4 @@ The planned feature set is a work in progress.  You can discuss these features i
 * Collaboration
 	* Realtime sharing and editing of Outlines
 * Automation
-	* Shortcuts support on iPad and iPhone
-	* AppleScript Support on Mac
-	* A cross platform scripting environment
+	* Shortcuts support
