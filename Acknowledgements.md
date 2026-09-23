@@ -31,3 +31,9 @@ This is used for import and export of markdown strings. These are used in markdo
 
 ### [Semaphore](https://github.com/groue/Semaphore)
 Watching out for Actor reentrancy when protecting external resources.
+
+### [Readability](https://github.com/mozilla/readability)
+Web page content extraction.
+
+### [SwiftyJSCore](https://github.com/michalbencur/SwiftyJSCore)
+Makes calling JavaScript from Swift easier and more reliable.
