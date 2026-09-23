@@ -15,6 +15,9 @@ This class was copied in and modified to provide keyboard capabilities to the su
 ### [RSCore](https://github.com/Ranchero-Software/RSCore)
 Some classes from RSCore were used to provide common functionality and are included in the VinUtility package.
 
+### [Readability](https://github.com/mozilla/readability)
+Web page content extraction.
+
 # Dependencies
 
 ### [Swift Collections](https://github.com/apple/swift-collections)
@@ -31,9 +34,6 @@ This is used for import and export of markdown strings. These are used in markdo
 
 ### [Semaphore](https://github.com/groue/Semaphore)
 Watching out for Actor reentrancy when protecting external resources.
-
-### [Readability](https://github.com/mozilla/readability)
-Web page content extraction.
 
 ### [SwiftyJSCore](https://github.com/michalbencur/SwiftyJSCore)
 Makes calling JavaScript from Swift easier and more reliable.
